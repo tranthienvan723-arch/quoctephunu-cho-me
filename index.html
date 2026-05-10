@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chúc mừng mẹ 8/3</title>
+<title>HAPPY BIRTHDAY MOTHER</title>
 
 <style>
 
@@ -56,7 +56,20 @@ p{
     font-size:28px;
     animation:roi 8s linear infinite;
 }
-
+.banhkem{
+    position:absolute;
+    font-size: 30px;
+    animation:quay 6s linear infinite;
+}
+@keyframes quay
+{
+    0%{
+        transform: translateY(0vh) rotate(0deg);
+    }
+    100%{
+        transform: translateY(0vh) rotate(360deg);
+    }
+}
 @keyframes roi{
     0%{
         transform:translateY(-10vh) rotate(0deg);
@@ -72,49 +85,43 @@ p{
 <body>
 
 <div class="container">
-<h1>💐 Chúc mừng mẹ ngày 8/3 💐</h1>
+<h1>🎉 Chúc mừng mẹ sinh nhật vui vẻ 🎉</h1>
 
 <p>
-Chúc mẹ Ngày Quốc tế Phụ nữ 8/3 thật ấm áp và ý nghĩa.  
-Con mong mẹ mãi giữ nụ cười hiền hậu ấy.
+Chúc mẹ luôn trẻ đẹp,hạnh phúc,thành công khi bước sang 1 tuổi mới.
 </p>
 
 <p>
-Cảm ơn mẹ vì những bữa cơm ngon và vòng tay ấm áp.  
-Con tự hào vì được làm con của mẹ.  
-Chúc mẹ thật nhiều hoa và thật nhiều yêu thương 💖
+Yêu mẹ thật nhiều 💖
 </p>
 
 </div>
 
 <script>
 
-function taoTim(){
-    const tim=document.createElement("div");
-    tim.classList.add("heart");
-    tim.innerHTML="💖";
-    tim.style.left=Math.random()*100+"vw";
-    tim.style.animationDuration=(3+Math.random()*3)+"s";
-    document.body.appendChild(tim);
-
-    setTimeout(()=>{tim.remove();},6000);
-}
-
-setInterval(taoTim,500);
 
 function taoHoa(){
     const hoa=document.createElement("div");
     hoa.classList.add("flower");
-    hoa.innerHTML="🌸";
+    hoa.innerHTML="🎈";
     hoa.style.left=Math.random()*100+"vw";
     hoa.style.animationDuration=(5+Math.random()*5)+"s";
     document.body.appendChild(hoa);
 
     setTimeout(()=>{hoa.remove();},8000);
 }
-
 setInterval(taoHoa,700);
+function taobanhkem(){
+    const cakes=document.createElement("div");
+    cakes.classList.add("banhkem");
+    cakes.innerHTML="🎂";
+    cakes.style.left=Math.random()*100+"vw";
+    cakes.style.animationDuration=(5+Math.random()*5)+"s";
+    document.body.appendChild(cakes);
 
+    setTimeout(()=>{cakes.remove();},8000);
+}
+setInterval(taobanhkem,400)
 </script>
 
 </body>
